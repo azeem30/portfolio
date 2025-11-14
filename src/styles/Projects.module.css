@@ -1,0 +1,233 @@
+.projects {
+  height: 90vh;
+  background: linear-gradient(120deg, #a4b4ff, #eddbff, #a4b4ff);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.projectItem {
+  height: fit-content;
+  padding: 10px;
+  background: linear-gradient(130deg, #4a5568, #718096, #4a5568);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  border: 3px solid #2d3748;
+  border-radius: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.projectItem:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(74, 85, 104, 0.3);
+  transition: all 0.3s ease;
+}
+
+.imageContainer {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(135deg, #f8fafc, #f1f5f9, #f8fafc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+}
+
+.image {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.title {
+  width: 100%;
+  padding: 5px;
+  color: #2d3748;
+  background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.title:hover {
+  color: #1a202c;
+  text-decoration: underline;
+}
+
+.chips {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.iconContainer {
+  background: linear-gradient(120deg, #48bb78, #68d391);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border: 2px solid #2f855a;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.iconContainer:hover {
+  transform: scale(1.05);
+}
+
+.icons {
+  width: 30px;
+  height: 30px;
+  padding: 5px;
+  background: #ffffff;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.iconText {
+  color: #2d3748;
+  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  padding-right: 10px;
+}
+
+.descriptionContainer {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+}
+
+.description {
+  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #4a5568;
+  text-align: justify;
+  line-height: 1.4;
+}
+
+.yearContainer {
+  padding: 5px 10px 5px 10px;
+  background: linear-gradient(45deg, #4a5568, #718096, #4a5568);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+.yearContainer:hover {
+  transform: scale(1.1);
+}
+
+.year {
+  color: #ffffff;
+  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .projects {
+    height: auto;
+    min-height: 100vh;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .projectItem {
+    padding: 8px;
+    gap: 8px;
+    border-width: 2px;
+    border-radius: 15px;
+  }
+
+  .imageContainer {
+    padding: 8px;
+  }
+
+  .image {
+    width: 40px;
+    height: 40px;
+  }
+
+  .header {
+    gap: 8px;
+  }
+
+  .title {
+    font-size: 18px;
+    padding: 4px;
+  }
+
+  .chips {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .iconContainer {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 8px;
+    padding: 5px;
+  }
+
+  .iconContainer:hover {
+    transform: scale(1.01);
+  }
+
+  .icons {
+    width: 25px;
+    height: 25px;
+  }
+
+  .iconText {
+    font-size: 13px;
+    padding-right: 5px;
+  }
+
+  .descriptionContainer {
+    padding: 8px;
+  }
+
+  .description {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .yearContainer {
+    padding: 4px 8px;
+    align-self: flex-end;
+  }
+
+  .year {
+    font-size: 13px;
+  }
+}

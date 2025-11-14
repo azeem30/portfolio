@@ -1,0 +1,164 @@
+.education {
+  height: 90vh;
+  background: linear-gradient(120deg, #a4b4ff, #eddbff, #a4b4ff);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5vh;
+  background-size: 300% 300%;
+  animation: flow 5s linear infinite;
+}
+
+.educationItem {
+  width: 80%;
+  padding: 20px;
+  background: linear-gradient(130deg, #f8fafc, #f1f5f9, #f8fafc);
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+  border: 2px solid #4a5568;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.imageContainer {
+  width: 12%;
+  height: 100%;
+  padding: 10px;
+  background: #ffffff;
+  border-radius: 5px;
+  border: 1px solid #e2e8f0;
+}
+
+.collegeImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.infoContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.degree {
+  color: #2d3748;
+  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.specialization {
+  color: #4a5568;
+  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.institution {
+  color: #718096;
+  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.degree:hover,
+.specialization:hover,
+.institution:hover {
+  transform: scale(1.01);
+}
+
+.yearContainer {
+  padding: 5px 10px 5px 10px;
+  background: linear-gradient(45deg, #4a5568, #718096, #4a5568);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+.yearContainer:hover {
+  transform: scale(1.1);
+}
+
+.year {
+  color: #ffffff;
+  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+@keyframes flow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@media (max-width: 768px) {
+  .education {
+    height: auto;
+    min-height: 100vh;
+    padding: 40px 0;
+    gap: 4vh;
+  }
+
+  .educationItem {
+    width: 90%;
+    padding: 15px;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .imageContainer {
+    width: 80px;
+    height: 80px;
+    padding: 8px;
+  }
+
+  .infoContainer {
+    align-items: center;
+    gap: 8px;
+  }
+
+  .degree {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .specialization {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .institution {
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .yearContainer {
+    padding: 4px 8px;
+  }
+
+  .year {
+    font-size: 12px;
+  }
+}

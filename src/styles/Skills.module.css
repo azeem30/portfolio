@@ -1,0 +1,91 @@
+.skills {
+  height: 90vh;
+  background: linear-gradient(120deg, #a4b4ff, #eddbff, #a4b4ff);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.skillItem {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.skillContainer {
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border: 2px solid #4a5568;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.skillContainer:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(74, 85, 104, 0.3);
+  transition: all 0.3s ease;
+}
+
+.skillIcon {
+  width: 140px;
+  height: 140px;
+  padding: 10px;
+  object-fit: contain;
+  background: #ffffff;
+  border-radius: 20px;
+}
+
+.skillName {
+  margin: 0 0 10px 0;
+  padding: 2px 5px 2px 5px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #4a5568, #718096, #4a5568);
+  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.skillName:hover {
+  transform: scale(1.01);
+}
+
+@media (max-width: 768px) {
+  .skills {
+    height: auto;
+    min-height: 100vh;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .skillContainer {
+    gap: 8px;
+    border-radius: 15px;
+  }
+
+  .skillIcon {
+    width: 110px;
+    height: 110px;
+    padding: 8px;
+    border-radius: 15px;
+  }
+
+  .skillName {
+    font-size: 16px;
+    margin: 0 0 8px 0;
+    padding: 2px 4px;
+  }
+}
