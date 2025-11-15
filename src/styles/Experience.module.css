@@ -59,24 +59,21 @@
 
 .company {
   color: #2d3748;
-  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
-    sans-serif;
+  font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 28px;
   font-weight: 700;
 }
 
 .role {
   color: #4a5568;
-  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
-    sans-serif;
+  font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 20px;
   font-weight: 600;
 }
 
 .description {
   color: #718096;
-  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
-    sans-serif;
+  font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 16px;
   text-align: justify;
   font-weight: 500;
@@ -105,8 +102,7 @@
 
 .year {
   color: #ffffff;
-  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
-    sans-serif;
+  font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 14px;
   font-weight: 500;
 }
@@ -146,17 +142,20 @@
   .company {
     font-size: 24px;
     text-align: center;
+    font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   }
 
   .role {
     font-size: 18px;
     text-align: center;
+    font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   }
 
   .description {
     font-size: 14px;
     text-align: left;
     line-height: 1.4;
+    font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   }
 
   .yearContainer {
@@ -165,5 +164,6 @@
 
   .year {
     font-size: 14px;
+    font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   }
 }

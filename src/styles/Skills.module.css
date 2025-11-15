@@ -49,8 +49,7 @@
   padding: 2px 5px 2px 5px;
   color: #ffffff;
   background: linear-gradient(135deg, #4a5568, #718096, #4a5568);
-  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
-    sans-serif;
+  font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 18px;
   font-weight: 600;
   text-align: center;
@@ -87,5 +86,6 @@
     font-size: 16px;
     margin: 0 0 8px 0;
     padding: 2px 4px;
+    font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   }
 }

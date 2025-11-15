@@ -49,24 +49,21 @@
 
 .degree {
   color: #2d3748;
-  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
-    sans-serif;
+  font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 30px;
   font-weight: 700;
 }
 
 .specialization {
   color: #4a5568;
-  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
-    sans-serif;
+  font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 20px;
   font-weight: 600;
 }
 
 .institution {
   color: #718096;
-  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
-    sans-serif;
+  font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 16px;
   font-weight: 500;
 }
@@ -94,8 +91,7 @@
 
 .year {
   color: #ffffff;
-  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
-    sans-serif;
+  font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 14px;
   font-weight: 500;
 }
@@ -142,16 +138,19 @@
   .degree {
     font-size: 22px;
     text-align: center;
+    font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   }
 
   .specialization {
     font-size: 18px;
     text-align: center;
+    font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   }
 
   .institution {
     font-size: 14px;
     text-align: center;
+    font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   }
 
   .yearContainer {
@@ -160,5 +159,6 @@
 
   .year {
     font-size: 12px;
+    font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   }
 }

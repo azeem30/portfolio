@@ -1,5 +1,21 @@
-* {
+@font-face {
+  font-family: "SF-Pro";
+  src: url("../assets/fonts/SF-Pro.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "SF-Pro";
+  src: url("../assets/fonts/SF-Pro-Italic.ttf") format("truetype");
+  font-weight: normal;
+  font-style: italic;
+}
+
+:global(*) {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: "SF-Pro", Arial, Helvetica, sans-serif;
+  scroll-behavior: smooth;
 }

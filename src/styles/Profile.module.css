@@ -58,8 +58,7 @@
 
 .name {
   color: #2d3748;
-  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
-    sans-serif;
+  font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 50px;
   font-weight: 700;
 }
@@ -79,8 +78,7 @@
 
 .role {
   color: #4a5568;
-  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
-    sans-serif;
+  font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 20px;
   font-weight: 600;
   font-style: italic;
@@ -100,8 +98,7 @@
 
 .location {
   color: #5a67d8;
-  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
-    sans-serif;
+  font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 20px;
   font-weight: 600;
   font-style: italic;
@@ -174,16 +171,19 @@
   .name {
     font-size: 32px;
     text-align: center;
+    font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   }
 
   .role {
     font-size: 18px;
     text-align: center;
+    font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   }
 
   .location {
     font-size: 18px;
     text-align: center;
+    font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   }
 
   .socialContainer {

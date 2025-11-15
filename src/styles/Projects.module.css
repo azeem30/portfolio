@@ -11,7 +11,7 @@
 .projectItem {
   height: fit-content;
   padding: 10px;
-  background: linear-gradient(130deg, #4a5568, #718096, #4a5568);
+  background: linear-gradient(0deg, #f8fafc, #f1f5f9, #f8fafc);
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
@@ -59,8 +59,7 @@
   padding: 5px;
   color: #2d3748;
   background: linear-gradient(135deg, #f8fafc, #f1f5f9);
-  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
-    sans-serif;
+  font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 20px;
   font-weight: 700;
   text-decoration: none;
@@ -105,8 +104,7 @@
 
 .iconText {
   color: #2d3748;
-  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
-    sans-serif;
+  font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 14px;
   font-weight: 500;
   padding-right: 10px;
@@ -121,8 +119,7 @@
 }
 
 .description {
-  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
-    sans-serif;
+  font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 14px;
   font-weight: 500;
   color: #4a5568;
@@ -147,8 +144,7 @@
 
 .year {
   color: #ffffff;
-  font-family: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont,
-    sans-serif;
+  font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 14px;
   font-weight: 500;
 }
@@ -185,6 +181,7 @@
   .title {
     font-size: 18px;
     padding: 4px;
+    font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   }
 
   .chips {
@@ -211,6 +208,7 @@
   .iconText {
     font-size: 13px;
     padding-right: 5px;
+    font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   }
 
   .descriptionContainer {
@@ -220,6 +218,7 @@
   .description {
     font-size: 13px;
     line-height: 1.4;
+    font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   }
 
   .yearContainer {
@@ -229,5 +228,6 @@
 
   .year {
     font-size: 13px;
+    font-family: "SF-Pro", -apple-system, BlinkMacSystemFont, sans-serif;
   }
 }
